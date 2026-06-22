@@ -1,0 +1,10 @@
+namespace StoryCamera.Utils;
+
+public enum CameraRotateEnum
+{
+	VERTICALAXIS = 1,
+	LONGITUDINALAXIS,
+	GYRATION,
+	LOWERRIGHTUPPERLEFT,
+	LOWERLEFTUPPERRIGHT
+}

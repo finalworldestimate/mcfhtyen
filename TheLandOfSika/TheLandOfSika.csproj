@@ -1,0 +1,58 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>TheLandOfSika</AssemblyName>
+    <GenerateAssemblyInfo>False</GenerateAssemblyInfo>
+    <TargetFramework>net472</TargetFramework>
+  </PropertyGroup>
+  <PropertyGroup>
+    <LangVersion>15.0</LangVersion>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+    <CheckForOverflowUnderflow>False</CheckForOverflowUnderflow>
+  </PropertyGroup>
+  <PropertyGroup />
+  <ItemGroup />
+  <ItemGroup>
+    <Reference Include="TaleWorlds.MountAndBlade" />
+    <Reference Include="TaleWorlds.Engine" />
+    <Reference Include="TaleWorlds.Library" />
+    <Reference Include="TaleWorlds.CampaignSystem" />
+    <Reference Include="BaseOverhaul">
+      <HintPath>..\..\bin\Win64_Shipping_Client\BaseOverhaul.dll</HintPath>
+    </Reference>
+    <Reference Include="0Harmony" />
+    <Reference Include="TaleWorlds.TwoDimension" />
+    <Reference Include="TaleWorlds.Core" />
+    <Reference Include="TaleWorlds.Localization" />
+    <Reference Include="TaleWorlds.SaveSystem" />
+    <Reference Include="TaleWorlds.CampaignSystem.ViewModelCollection" />
+    <Reference Include="TaleWorlds.ModuleManager" />
+    <Reference Include="TaleWorlds.ObjectSystem" />
+    <Reference Include="TaleWorlds.MountAndBlade.GauntletUI" />
+    <Reference Include="TaleWorlds.GauntletUI.Data" />
+    <Reference Include="TaleWorlds.MountAndBlade.GauntletUI.Widgets" />
+    <Reference Include="SandBox.ViewModelCollection" />
+    <Reference Include="Newtonsoft.Json" />
+    <Reference Include="SandBox" />
+    <Reference Include="SettlementSelfBuild">
+      <HintPath>..\..\bin\Win64_Shipping_Client\SettlementSelfBuild.dll</HintPath>
+    </Reference>
+    <Reference Include="TaleWorlds.Core.ViewModelCollection" />
+    <Reference Include="TaleWorlds.ScreenSystem" />
+    <Reference Include="TaleWorlds.Engine.GauntletUI" />
+    <Reference Include="TaleWorlds.InputSystem" />
+    <Reference Include="QuestSystem">
+      <HintPath>..\..\bin\Win64_Shipping_Client\QuestSystem.dll</HintPath>
+    </Reference>
+    <Reference Include="TaleWorlds.GauntletUI" />
+    <Reference Include="SandBox.View" />
+    <Reference Include="System.Core" />
+    <Reference Include="PetSystem">
+      <HintPath>..\..\bin\Win64_Shipping_Client\PetSystem.dll</HintPath>
+    </Reference>
+    <Reference Include="TaleWorlds.MountAndBlade.View" />
+    <Reference Include="TaleWorlds.DotNet" />
+    <Reference Include="StoryCamera">
+      <HintPath>..\..\bin\Win64_Shipping_Client\StoryCamera.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+</Project>

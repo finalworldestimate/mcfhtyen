@@ -1,0 +1,239 @@
+﻿<Module>
+  <Name value="TheLandOfSika"/>
+  <Id value="TheLandOfSika"/>
+  <Version value="v1.5.0"/>
+  <SingleplayerModule value="true"/>
+  <MultiplayerModule value="false"/>
+  <DependedModules>
+    <DependedModule Id="Native" DependentVersion="v1.0.2" />
+    <DependedModule Id="SandBoxCore" DependentVersion="v1.0.2" />
+    <DependedModule Id="Sandbox" DependentVersion="v1.0.2" />
+    <DependedModule Id="StoryMode" DependentVersion="v1.0.2" />
+    <DependedModule Id="CustomBattle" DependentVersion="v1.0.2" />
+  </DependedModules>
+  <DependedModuleMetadatas>
+    <DependedModuleMetadata id="Native" order="LoadBeforeThis" version="v1.0.2*" />
+    <DependedModuleMetadata id="SandBoxCore" order="LoadBeforeThis" version="v1.0.2.*" />
+    <DependedModuleMetadata id="Sandbox" order="LoadBeforeThis" version="v1.0.2.*" />
+    <DependedModuleMetadata id="StoryMode" order="LoadBeforeThis" version="v1.0.2.*" />
+    <DependedModuleMetadata id="CustomBattle" order="LoadBeforeThis" version="v1.0.2.*" />
+  </DependedModuleMetadatas>
+  <SubModules>
+    <SubModule>
+      <Name value="BaseOverhaul"/>
+      <DLLName value="BaseOverhaul.dll"/>
+      <SubModuleClassType value="BaseOverhaul.SubModule"/>
+      <Tags>
+        <Tag key="DedicatedServerType" value="none" />
+        <Tag key="IsNoRenderModeElement" value="false" />
+      </Tags>
+    </SubModule>
+
+    <SubModule>
+      <Name value="SettlementSelfBuild"/>
+      <DLLName value="SettlementSelfBuild.dll"/>
+      <SubModuleClassType value="SettlementSelfBuild.SubModule"/>
+      <Tags>
+        <Tag key="DedicatedServerType" value="none" />
+        <Tag key="IsNoRenderModeElement" value="false" />
+      </Tags>
+    </SubModule>
+
+    <SubModule>
+      <Name value="PetSystem"/>
+      <DLLName value="PetSystem.dll"/>
+      <SubModuleClassType value="PetSystem.SubModule"/>
+      <Tags>
+        <Tag key="DedicatedServerType" value="none" />
+        <Tag key="IsNoRenderModeElement" value="false" />
+      </Tags>
+    </SubModule>
+
+    <SubModule>
+      <Name value="QuestSystem"/>
+      <DLLName value="QuestSystem.dll"/>
+      <SubModuleClassType value="QuestSystem.SubModule"/>
+      <Tags>
+        <Tag key="DedicatedServerType" value="none" />
+        <Tag key="IsNoRenderModeElement" value="false" />
+      </Tags>
+    </SubModule>
+
+    <SubModule>
+      <Name value="TheLandOfSika"/>
+      <DLLName value="TheLandOfSika.dll"/>
+      <SubModuleClassType value="TheLandOfSika.SubModule"/>
+      <Tags>
+        <Tag key="DedicatedServerType" value="none" />
+        <Tag key="IsNoRenderModeElement" value="false" />
+      </Tags>
+    </SubModule>
+    <SubModule>
+      <Name value="StoryCamera"/>
+      <DLLName value="StoryCamera.dll"/>
+      <SubModuleClassType value="StoryCamera.SubModule"/>
+      <Tags>
+        <Tag key="DedicatedServerType" value="none" />
+        <Tag key="IsNoRenderModeElement" value="false" />
+      </Tags>
+    </SubModule>
+
+  </SubModules>
+
+  <Xmls>
+    <!--<XmlNode>
+      <XmlName id="Monsters" path="Sika_monsters_Animals"/>
+      <IncludedGameTypes>
+        <GameType value="Campaign"/>
+        <GameType value="CampaignStoryMode"/>
+      </IncludedGameTypes>
+    </XmlNode>
+    <XmlNode>
+      <XmlName id="SkeletonScales" path="Sika_skeleton_scales"/>
+      <IncludedGameTypes>
+        <GameType value="Campaign"/>
+        <GameType value="CampaignStoryMode"/>
+      </IncludedGameTypes>
+    </XmlNode>-->
+    <!--角色统一文件夹-->
+    <!--<XmlNode>
+      <XmlName id="NPCCharacters" path="Sika_spcharacters"/>
+      <IncludedGameTypes>
+        <GameType value = "Campaign"/>
+        <GameType value = "CampaignStoryMode"/>
+      </IncludedGameTypes>
+    </XmlNode>-->
+    <!--角色统一文件夹-->
+    <!--物品统一文件夹-->
+    <!--<XmlNode>
+      <XmlName id="Items" path="Sika_spitems"/>
+      <IncludedGameTypes>
+        <GameType value = "Campaign"/>
+        <GameType value = "CampaignStoryMode"/>
+      </IncludedGameTypes>
+    </XmlNode>-->
+    <!--物品统一文件夹-->
+    <!--配件统一文件夹-->
+    <!--<XmlNode>
+      <XmlName id="CraftingPieces" path="Sika_pieces"/>
+      <IncludedGameTypes>
+        <GameType value = "Campaign"/>
+        <GameType value = "CampaignStoryMode"/>
+      </IncludedGameTypes>
+    </XmlNode>-->
+    <!--配件统一文件夹-->
+    <!-- 百科全书术语文本因不能留空 暂时屏蔽 -->
+    <!--    <XmlNode>
+      <XmlName id="Concepts" path="Sika_concept_string"/>
+      <IncludedGameTypes>
+        <GameType value = "Campaign"/>
+        <GameType value = "CampaignStoryMode"/>
+      </IncludedGameTypes>
+    </XmlNode>  -->
+    <!--   <XmlNode>
+      <XmlName id="SPCultures" path="Sika_cultures"/>
+      <IncludedGameTypes>
+        <GameType value = "Campaign"/>
+        <GameType value = "CampaignStoryMode"/>
+      </IncludedGameTypes>
+    </XmlNode>
+    <XmlNode>
+      <XmlName id="Heroes" path="Sika_Heroes"/>
+      <IncludedGameTypes>
+        <GameType value = "Campaign"/>
+        <GameType value = "CampaignStoryMode"/>
+      </IncludedGameTypes>
+    </XmlNode>
+    <XmlNode>
+      <XmlName id="Kingdoms" path="Sika_kingdoms"/>
+      <IncludedGameTypes>
+        <GameType value = "Campaign"/>
+        <GameType value = "CampaignStoryMode"/>
+      </IncludedGameTypes>
+    </XmlNode>
+    <XmlNode>
+      <XmlName id="LocationComplexTemplates" path="Sika_Location"/>
+      <IncludedGameTypes>
+        <GameType value = "Campaign"/>
+        <GameType value = "CampaignStoryMode"/>
+      </IncludedGameTypes>
+    </XmlNode>-->
+
+    <!--<XmlNode>
+      <XmlName id="CraftingTemplates" path="Sika_craftingtemplates"/>
+      <IncludedGameTypes>
+        <GameType value = "Campaign"/>
+        <GameType value = "CampaignStoryMode"/>
+      </IncludedGameTypes>
+    </XmlNode>-->
+    <!-- <XmlNode>
+      <XmlName id="partyTemplates" path="Sika_partyTemplates"/>
+      <IncludedGameTypes>
+        <GameType value = "Campaign"/>
+        <GameType value = "CampaignStoryMode"/>
+      </IncludedGameTypes>
+    </XmlNode>-->
+    <!-- <XmlNode>
+      <XmlName id="Settlements" path="Sika_Settlements"/>
+      <IncludedGameTypes>
+        <GameType value = "Campaign"/>
+        <GameType value = "CampaignStoryMode"/>
+      </IncludedGameTypes>
+    </XmlNode>
+     -->
+    <!-- 家族 -->
+    <!--  <XmlNode>
+      <XmlName id="Factions" path="Sika_Clans"/>
+      <IncludedGameTypes>
+        <GameType value = "Campaign"/>
+        <GameType value = "CampaignStoryMode"/>
+      </IncludedGameTypes>
+    </XmlNode>-->
+    <!-- 新家族 -->
+    <!--  <XmlNode>
+      <XmlName id="Factions" path="Sika_Factions"/>
+      <IncludedGameTypes>
+        <GameType value = "Campaign"/>
+        <GameType value = "CampaignStoryMode"/>
+      </IncludedGameTypes>
+    </XmlNode>-->
+    <!-- 装备模板 -->
+    <!--   <XmlNode>
+      <XmlName id="EquipmentRosters" path="Sika_equipmentTemplates"/>
+      <IncludedGameTypes>
+        <GameType value = "Campaign"/>
+        <GameType value = "CampaignStoryMode"/>
+      </IncludedGameTypes>
+    </XmlNode> -->
+    <!-- 脸部修改 -->
+    <!--<XmlNode>
+      <XmlName id="BodyProperties" path="Sika_bodyproperties"/>
+      <IncludedGameTypes>
+        <GameType value = "Campaign"/>
+        <GameType value = "CampaignStoryMode"/>
+      </IncludedGameTypes>
+    </XmlNode>-->
+    <!-- 脸部修改 -->
+    <!--  <XmlNode>
+      <XmlName id="SkillSets" path="Sika_skill_sets" />
+      <IncludedGameTypes>
+        <GameType value="Campaign" />
+        <GameType value="CampaignStoryMode" />
+      </IncludedGameTypes>
+    </XmlNode> -->
+	  <XmlNode>
+		  <XmlName id="GameText" path="Origin_native_strings"/>
+	  </XmlNode>
+	  <XmlNode>
+		  <XmlName id="GameText" path="Sika_new_strings"/>
+	  </XmlNode>
+    <XmlNode>
+			<XmlName id="Monsters" path="Sika_monsters_Animals"/>
+			<IncludedGameTypes>
+				<GameType value = "Campaign"/>
+				<GameType value = "CampaignStoryMode"/>
+				<GameType value = "CustomGame"/>
+			</IncludedGameTypes>
+		</XmlNode>
+  </Xmls>
+</Module>
