@@ -1,0 +1,40 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>QuestSystem</AssemblyName>
+    <GenerateAssemblyInfo>False</GenerateAssemblyInfo>
+    <TargetFramework>net472</TargetFramework>
+  </PropertyGroup>
+  <PropertyGroup>
+    <LangVersion>15.0</LangVersion>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+    <CheckForOverflowUnderflow>False</CheckForOverflowUnderflow>
+  </PropertyGroup>
+  <PropertyGroup />
+  <ItemGroup />
+  <ItemGroup>
+    <Reference Include="TaleWorlds.MountAndBlade" />
+    <Reference Include="TaleWorlds.Core" />
+    <Reference Include="TaleWorlds.CampaignSystem" />
+    <Reference Include="TaleWorlds.Localization" />
+    <Reference Include="TaleWorlds.Library" />
+    <Reference Include="TaleWorlds.Engine" />
+    <Reference Include="TaleWorlds.SaveSystem" />
+    <Reference Include="SandBox" />
+    <Reference Include="TaleWorlds.InputSystem" />
+    <Reference Include="StoryCamera">
+      <HintPath>..\..\bin\Win64_Shipping_Client\StoryCamera.dll</HintPath>
+    </Reference>
+    <Reference Include="SettlementSelfBuild">
+      <HintPath>..\..\bin\Win64_Shipping_Client\SettlementSelfBuild.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Core" />
+    <Reference Include="TaleWorlds.ObjectSystem" />
+    <Reference Include="TaleWorlds.DotNet" />
+    <Reference Include="BaseOverhaul">
+      <HintPath>..\..\bin\Win64_Shipping_Client\BaseOverhaul.dll</HintPath>
+    </Reference>
+    <Reference Include="PetSystem">
+      <HintPath>..\..\bin\Win64_Shipping_Client\PetSystem.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+</Project>

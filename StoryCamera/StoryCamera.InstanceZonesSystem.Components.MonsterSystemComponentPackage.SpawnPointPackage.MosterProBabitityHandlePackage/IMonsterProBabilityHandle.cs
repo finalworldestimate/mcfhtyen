@@ -1,0 +1,8 @@
+using StoryCamera.InstanceZonesSystem.Components.MonsterSystemComponentPackage.MosnterPackage;
+
+namespace StoryCamera.InstanceZonesSystem.Components.MonsterSystemComponentPackage.SpawnPointPackage.MosterProBabitityHandlePackage;
+
+internal interface IMonsterProBabilityHandle
+{
+	InstanceZonesMonster Handle(MonsterProbabilityQueue monsterProbabilityQueue, SpawnPoint spawnPoint);
+}
